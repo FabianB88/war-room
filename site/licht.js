@@ -6,15 +6,22 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // Opslag met geheugen als reserve (sommige browsers blokkeren localStorage).
+  const geheugen = {};
   const opslag = {
-    get(k) { try { return localStorage.getItem(k); } catch { return null; } },
-    set(k, v) { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch { /* */ } },
+    get(k) { try { return localStorage.getItem(k) ?? geheugen[k] ?? null; } catch { return geheugen[k] ?? null; } },
+    set(k, v) { if (v) geheugen[k] = v; else delete geheugen[k]; try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch { /* */ } },
   };
 
-  // teamcode uit de link halen en meteen uit de adresbalk verwijderen
-  const m = location.hash.match(/code=([A-Za-z0-9_]+)/);
-  if (m) { opslag.set("warroom-token", m[1]); history.replaceState(null, "", location.pathname + location.search); }
+  // Teamcode: uit de link halen. De code BLIJFT in de adresbalk staan, zodat elk gekopieerd
+  // adres meteen een werkende teamlink is voor nieuwe teamleden.
+  const codeUit = (tekst) => (String(tekst || "").match(/(github_pat_[A-Za-z0-9_]+|ghp_[A-Za-z0-9]+)/) || [])[1] || "";
+  const uitLink = codeUit(location.hash);
+  if (uitLink) opslag.set("warroom-token", uitLink);
   const token = () => opslag.get("warroom-token");
+  const teamlink = () => `${location.origin}${location.pathname}#code=${token()}`;
+  const toonCodeInAdres = () => { if (token()) history.replaceState(null, "", teamlink()); };
+  toonCodeInAdres();
 
   let cfg, items = [];
   const wachtend = new Map();   // id -> {naam, sinds}
@@ -226,7 +233,18 @@
     drop.addEventListener("drop", (e) => { const f = [...e.dataTransfer.files]; if (f.length) verstuur(f); });
     document.addEventListener("paste", (e) => { const f = [...(e.clipboardData?.files || [])]; if (f.length) verstuur(f); });
     $("#alleen-tekst").addEventListener("click", () => verstuur([]));
-    $("#code").addEventListener("change", (e) => { const v = e.target.value.trim(); if (v) { opslag.set("warroom-token", v); e.target.value = ""; $("#geen-toegang").hidden = true; status("Teamcode opgeslagen ✓", "ok"); laadItems(); } });
+    $("#code").addEventListener("input", (e) => {
+      const v = codeUit(e.target.value) || e.target.value.trim();   // losse code of de hele teamlink
+      if (v.length < 20) return;
+      opslag.set("warroom-token", v); e.target.value = "";
+      $("#geen-toegang").hidden = true; $("#deel").hidden = false; toonCodeInAdres();
+      status("Teamcode opgeslagen ✓ Je kunt nu uploaden.", "ok"); laadItems();
+    });
+    $("#deel").hidden = !token();
+    $("#deel").addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(teamlink()); status("✓ Teamlink gekopieerd. Stuur hem naar het nieuwe teamlid.", "ok"); }
+      catch { prompt("Kopieer deze teamlink en stuur hem naar het nieuwe teamlid:", teamlink()); }
+    });
     $("#zoek").addEventListener("input", (e) => { filter.zoek = e.target.value; render(); });
     $("#filter-afd").addEventListener("change", (e) => { filter.afd = e.target.value; render(); });
 
