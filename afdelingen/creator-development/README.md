@@ -21,6 +21,7 @@ _12 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Overzichtsrapport onderwijskunde: theorieën, didactiek en AI-implicaties](../research/2026-12-07-102039-913c-overzichtsrapport-onderwijskunde-theorie-n-didactiek-en-ai-i.md)
 - 2026-11-19 - [AI Onderzoeksacademie: zelfstudiecursus in 7 lessen](../research/2026-11-19-123841-7a86-ai-onderzoeksacademie-zelfstudiecursus-in-7-lessen.md)
 - 2026-11-19 - [Klein Nederlands taalmodel voor hoger onderwijs: kernsamenvatting rapport](../research/2026-11-19-121559-9b81-klein-nederlands-taalmodel-voor-hoger-onderwijs-kernsamenvat.md)
 - 2026-11-16 - [Soevereine AI voor beoordeling van softskills-voortgangsgesprekken in hbo](../research/2026-11-16-130021-2c6c-soevereine-ai-voor-beoordeling-van-softskills-voortgangsgesp.md)

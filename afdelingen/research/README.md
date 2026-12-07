@@ -2,10 +2,11 @@
 
 Verzamelt en duidt onderzoek, bronnen en inzichten.
 
-_15 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
+_16 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 | Datum | Titel | Type | Tags | Door |
 |---|---|---|---|---|
+| 2026-12-07 | [Overzichtsrapport onderwijskunde: theorieën, didactiek en AI-implicaties](2026-12-07-102039-913c-overzichtsrapport-onderwijskunde-theorie-n-didactiek-en-ai-i.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, privacy, studiebegeleiding, toetsing | Tein |
 | 2026-11-19 | [AI Onderzoeksacademie: zelfstudiecursus in 7 lessen](2026-11-19-123841-7a86-ai-onderzoeksacademie-zelfstudiecursus-in-7-lessen.md) | Bron / artikel | ai-in-hoger-onderwijs, onboarding, professionalisering, werkwijze | Jens Varwijk |
 | 2026-11-19 | [Klein Nederlands taalmodel voor hoger onderwijs: kernsamenvatting rapport](2026-11-19-121559-9b81-klein-nederlands-taalmodel-voor-hoger-onderwijs-kernsamenvat.md) | Onderzoek | ai-in-hoger-onderwijs, haalbaarheid, hbo, privacy, studiebegeleiding, toetsing | Amin |
 | 2026-11-16 | [Soevereine AI voor beoordeling van softskills-voortgangsgesprekken in hbo](2026-11-16-130021-2c6c-soevereine-ai-voor-beoordeling-van-softskills-voortgangsgesp.md) | Onderzoek | ai-in-hoger-onderwijs, haalbaarheid, hbo, privacy, softskills, toetsing | Jens Varwijk |
