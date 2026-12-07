@@ -14,6 +14,7 @@ _5 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Research-pitch: AI en leren, wat weten we nu?](../research/2026-12-07-105032-7425-research-pitch-ai-en-leren-wat-weten-we-nu.md)
 - 2026-12-07 - [Generatieve AI, onderzoekend vermogen en kwaliteit in het hbo](../creator-development/2026-12-07-104942-560f-generatieve-ai-onderzoekend-vermogen-en-kwaliteit-in-het-hbo.md)
 - 2026-12-07 - [Overzichtsrapport onderwijskunde: theorieën, didactiek en AI-implicaties](../research/2026-12-07-102039-913c-overzichtsrapport-onderwijskunde-theorie-n-didactiek-en-ai-i.md)
 - 2026-12-07 - [Feedback op brandbrief: oplossingsrichting en didactiek ontbreken](../creator-development/2026-12-07-095633-92b0-feedback-op-brandbrief-oplossingsrichting-en-didactiek-ontbr.md)
