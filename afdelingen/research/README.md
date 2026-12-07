@@ -2,11 +2,10 @@
 
 Verzamelt en duidt onderzoek, bronnen en inzichten.
 
-_26 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
+_25 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 | Datum | Titel | Type | Tags | Door |
 |---|---|---|---|---|
-| 2026-12-07 | [Inzending Pieter: onleesbaar zip-bestand, inhoud onbekend](2026-12-07-112548-294e-inzending-pieter-onleesbaar-zip-bestand-inhoud-onbekend.md) | Overig | documenten-delen, onderzoek, werkwijze | Pieter |
 | 2026-12-07 | [Link naar webpagina 'Expeditie · Onderwijs van de Toekomst'](2026-12-07-112101-1d0e-link-naar-webpagina-expeditie-onderwijs-van-de-toekomst.md) | Overig | ai-in-hoger-onderwijs, onderzoek, werkwijze | Pieter |
 | 2026-12-07 | [Life- en softskills en toetsing van hbo-studenten in het AI-tijdperk](2026-12-07-111600-7d24-life-en-softskills-en-toetsing-van-hbo-studenten-in-het-ai-t.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, cognitive-offloading, hbo, softskills, toetsing | Bart Gerritz |
 | 2026-12-07 | [Onbekend ScienceDirect-artikel (S0360131514002000), inhoud niet gelezen](2026-12-07-111248-eb0d-onbekend-sciencedirect-artikel-s0360131514002000-inhoud-niet.md) | Bron / artikel | bewijskwaliteit, hoger-onderwijs, onderzoek | Collin |
