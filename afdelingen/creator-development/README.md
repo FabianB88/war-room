@@ -2,10 +2,11 @@
 
 Maakt tools, prototypes en content.
 
-_10 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
+_11 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 | Datum | Titel | Type | Tags | Door |
 |---|---|---|---|---|
+| 2026-12-07 | [Brandbrief aan OCW: AI-geletterdheid en herinrichting van het hbo](2026-12-07-095535-9f61-brandbrief-aan-ocw-ai-geletterdheid-en-herinrichting-van-het.md) | Bron / artikel | ai-in-hoger-onderwijs, cognitive-offloading, docentcompetenties, hbo, softskills, toetsing | Fabian |
 | 2026-11-16 | [Docentacademie: e-learning AI-basiscompetenties voor docenten](2026-11-16-124446-61e8-docentacademie-e-learning-ai-basiscompetenties-voor-docenten.md) | Tool / prototype | ai-in-hoger-onderwijs, docentcompetenties, onboarding, professionalisering | Luna |
 | 2026-11-16 | [AI en hbo-leren eind 2026: valkuilen en herontwerp](2026-11-16-123652-2099-ai-en-hbo-leren-eind-2026-valkuilen-en-herontwerp.md) | Onderzoek | ai-in-hoger-onderwijs, arbeidsmarkt, bewijskwaliteit, cognitive-offloading, hbo, toetsing | Fabian |
 | 2026-11-16 | [AI-beoordeling van opnames: haalbaarheid, bias en regelgeving](2026-11-16-122835-47ac-ai-beoordeling-van-opnames-haalbaarheid-bias-en-regelgeving.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, privacy, toetsing | Fabian |
