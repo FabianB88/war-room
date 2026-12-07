@@ -23,6 +23,7 @@ _14 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Brief studenten aan MR HAN: toetsing herzien door AI](../centraal/2026-12-07-110349-9bef-brief-studenten-aan-mr-han-toetsing-herzien-door-ai.md)
 - 2026-12-07 - [Games als leermiddel in het hbo: literatuuronderzoek](../research/2026-12-07-110330-e110-games-als-leermiddel-in-het-hbo-literatuuronderzoek.md)
 - 2026-12-07 - [Projectgericht leren in het hbo: effectiviteit en rol van AI](../research/2026-12-07-110129-4c58-projectgericht-leren-in-het-hbo-effectiviteit-en-rol-van-ai.md)
 - 2026-12-07 - [Research-pitch: AI en leren, wat weten we nu?](../research/2026-12-07-105032-7425-research-pitch-ai-en-leren-wat-weten-we-nu.md)

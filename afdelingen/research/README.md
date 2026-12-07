@@ -28,6 +28,7 @@ _19 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Brief studenten aan MR HAN: toetsing herzien door AI](../centraal/2026-12-07-110349-9bef-brief-studenten-aan-mr-han-toetsing-herzien-door-ai.md)
 - 2026-12-07 - [Bijlagen beleidsdocument en brandbrief: AI en herinrichting hbo](../creator-development/2026-12-07-105254-07a3-bijlagen-beleidsdocument-en-brandbrief-ai-en-herinrichting-h.md)
 - 2026-12-07 - [Generatieve AI, onderzoekend vermogen en kwaliteit in het hbo](../creator-development/2026-12-07-104942-560f-generatieve-ai-onderzoekend-vermogen-en-kwaliteit-in-het-hbo.md)
 - 2026-12-07 - [Feedback op brandbrief: oplossingsrichting en didactiek ontbreken](../creator-development/2026-12-07-095633-92b0-feedback-op-brandbrief-oplossingsrichting-en-didactiek-ontbr.md)
