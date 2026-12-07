@@ -1,5 +1,78 @@
 [
   {
+    "id": "2026-12-07-111248-eb0d",
+    "afdeling": "research",
+    "datum": "2026-12-07T11:12:48+00:00",
+    "verwerkt_op": "2026-12-07T11:13:47+00:00",
+    "ingestuurd_door": "Collin",
+    "notitie": "",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360131514002000",
+    "bestanden": [],
+    "opmerkingen": [
+      "Link kon niet geopend worden (HTTPError); alleen de URL is meegenomen"
+    ],
+    "titel": "Onbekend ScienceDirect-artikel (S0360131514002000), inhoud niet gelezen",
+    "samenvatting": "Collin stuurde alleen een link naar een ScienceDirect-artikel in met PII-code S0360131514002000, zonder notitie. De link kon niet geopend worden (HTTPError), dus de inhoud, titel, auteurs en conclusies zijn niet beschikbaar. Uit de URL is alleen af te leiden dat het om een artikel gaat bij Elsevier/ScienceDirect; het prefix 0360-1315 hoort bij het tijdschrift Computers & Education, en 14 wijst op publicatiejaar 2014. Dit is een afleiding uit het codeformaat en niet bevestigd. Er kan geen inhoudelijke samenvatting gegeven worden.",
+    "kernpunten": [
+      "Alleen een URL ontvangen; geen notitie van Collin over waarom het relevant is.",
+      "Link niet te openen (HTTPError), dus geen enkele inhoud gelezen.",
+      "Code S0360131514002000 wijst vermoedelijk op Computers & Education, circa 2014 (niet geverifieerd).",
+      "Een artikel uit 2014 is mogelijk verouderd voor een challenge over de huidige AI-revolutie in het onderwijs.",
+      "Vervolgstap: Collin vragen om titel, abstract of de PDF aan te leveren, of de link opnieuw proberen."
+    ],
+    "type": "bron",
+    "tags": [
+      "bewijskwaliteit",
+      "hoger-onderwijs",
+      "onderzoek"
+    ],
+    "relevantie": "Relevantie voor de challenge kan niet worden vastgesteld, omdat de inhoud onbekend is. Het team kan Collin vragen de titel en het belang toe te lichten voordat er iets mee gedaan wordt.",
+    "ook_relevant_voor": [],
+    "brontype": "overig",
+    "betrouwbaarheid": "",
+    "betrouwbaarheid_toelichting": "Niet te beoordelen omdat het artikel niet gelezen kon worden; ScienceDirect is een uitgeversplatform, maar de kwaliteit van dit specifieke artikel is onbekend.",
+    "onzekerheden": "Titel, auteurs, onderwerp, methode en resultaten zijn onbekend. Tijdschrift en jaartal zijn slechts afgeleid uit de URL-code. Onduidelijk of het artikel over AI gaat en of het nog actueel is.",
+    "ai": true,
+    "md_pad": "afdelingen/research/2026-12-07-111248-eb0d-onbekend-sciencedirect-artikel-s0360131514002000-inhoud-niet.md",
+    "issue": 49
+  },
+  {
+    "id": "2026-12-07-111231-8ce4",
+    "afdeling": "research",
+    "datum": "2026-12-07T11:12:31+00:00",
+    "verwerkt_op": "2026-12-07T11:13:40+00:00",
+    "ingestuurd_door": "Collin",
+    "notitie": "",
+    "link": "https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.12948",
+    "bestanden": [],
+    "opmerkingen": [
+      "Link kon niet geopend worden (HTTPError); alleen de URL is meegenomen"
+    ],
+    "titel": "Wiley-artikel in BJET (DOI 10.1111/bjet.12948), inhoud onbekend",
+    "samenvatting": "Collin (Research) stuurde alleen een link in naar een artikel in het British Journal of Educational Technology (BERA/Wiley) met DOI 10.1111/bjet.12948. De link kon niet geopend worden (HTTPError) en er is geen notitie meegegeven, dus de inhoud, methode en conclusies zijn onbekend. Uit de URL blijkt alleen het tijdschrift en de DOI. Er kan geen inhoudelijke samenvatting worden gegeven zonder het artikel zelf.",
+    "kernpunten": [
+      "Alleen de URL is beschikbaar; het artikel is niet gelezen.",
+      "Bron is het tijdschrift British Journal of Educational Technology (BERA, uitgegeven door Wiley), DOI 10.1111/bjet.12948.",
+      "Titel, auteurs, publicatiejaar, onderzoeksopzet en resultaten zijn onbekend.",
+      "Collin heeft geen toelichting gegeven over waarom dit relevant is."
+    ],
+    "type": "bron",
+    "tags": [
+      "ai-in-hoger-onderwijs",
+      "bewijskwaliteit",
+      "onderzoek"
+    ],
+    "relevantie": "Of dit artikel ertoe doet voor de challenge 'De revolutie van AI in het onderwijs' is op dit moment niet te beoordelen. Vraag Collin om een korte toelichting of de tekst/abstract opnieuw in te sturen.",
+    "ook_relevant_voor": [],
+    "brontype": "wetenschappelijk onderzoek",
+    "betrouwbaarheid": "",
+    "betrouwbaarheid_toelichting": "Het artikel is niet gelezen; alleen op basis van de URL lijkt het een peer-reviewed tijdschriftbron, maar dat is niet geverifieerd.",
+    "onzekerheden": "Inhoud, onderwerp, methode, steekproef, conclusies en beperkingen zijn onbekend omdat de link niet geopend kon worden. Het brontype is afgeleid uit de URL en niet bevestigd. Het is ook onduidelijk waarom Collin dit heeft ingestuurd.",
+    "ai": true,
+    "md_pad": "afdelingen/research/2026-12-07-111231-8ce4-wiley-artikel-in-bjet-doi-10-1111-bjet-12948-inhoud-onbekend.md",
+    "issue": 48
+  },
+  {
     "id": "2026-12-07-111216-4e56",
     "afdeling": "research",
     "datum": "2026-12-07T11:12:16+00:00",

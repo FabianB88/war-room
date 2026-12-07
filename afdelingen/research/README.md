@@ -2,10 +2,12 @@
 
 Verzamelt en duidt onderzoek, bronnen en inzichten.
 
-_21 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
+_23 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 | Datum | Titel | Type | Tags | Door |
 |---|---|---|---|---|
+| 2026-12-07 | [Onbekend ScienceDirect-artikel (S0360131514002000), inhoud niet gelezen](2026-12-07-111248-eb0d-onbekend-sciencedirect-artikel-s0360131514002000-inhoud-niet.md) | Bron / artikel | bewijskwaliteit, hoger-onderwijs, onderzoek | Collin |
+| 2026-12-07 | [Wiley-artikel in BJET (DOI 10.1111/bjet.12948), inhoud onbekend](2026-12-07-111231-8ce4-wiley-artikel-in-bjet-doi-10-1111-bjet-12948-inhoud-onbekend.md) | Bron / artikel | ai-in-hoger-onderwijs, bewijskwaliteit, onderzoek | Collin |
 | 2026-12-07 | [Meta-analyse: gamification verhoogt intrinsieke motivatie slechts beperkt](2026-12-07-111216-4e56-meta-analyse-gamification-verhoogt-intrinsieke-motivatie-sle.md) | Onderzoek | bewijskwaliteit, gamification, hoger-onderwijs, meta-analyse, motivatie | Collin |
 | 2026-12-07 | [Meta-analyse: effect van gamification op leren (Sailer & Homner)](2026-12-07-111013-805d-meta-analyse-effect-van-gamification-op-leren-sailer-homner.md) | Onderzoek | bewijskwaliteit, gamification, meta-analyse, motivatie, samenwerking | Colllin |
 | 2026-12-07 | [Games als leermiddel in het hbo: literatuuronderzoek](2026-12-07-110330-e110-games-als-leermiddel-in-het-hbo-literatuuronderzoek.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, docentcompetenties, hbo, privacy, softskills | Tein |
