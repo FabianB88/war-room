@@ -34,6 +34,7 @@ _25 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Beleidsvoorstel 'Leren mét AI' voor hbo aan OCW (v3.2)](../creator-development/2026-12-07-115214-ccac-beleidsvoorstel-leren-m-t-ai-voor-hbo-aan-ocw-v3-2.md)
 - 2026-12-07 - [Brief aan MR HAN: AI-toetsing en voorstel mondeling gesprek](../centraal/2026-12-07-113410-bd53-brief-aan-mr-han-ai-toetsing-en-voorstel-mondeling-gesprek.md)
 - 2026-12-07 - [Onderbouwing: AI in projectgebaseerd leren (PBL)](../creator-development/2026-12-07-110724-65be-onderbouwing-ai-in-projectgebaseerd-leren-pbl.md)
 - 2026-12-07 - [Brief studenten aan MR HAN: toetsing herzien door AI](../centraal/2026-12-07-110349-9bef-brief-studenten-aan-mr-han-toetsing-herzien-door-ai.md)

@@ -2,10 +2,11 @@
 
 Maakt tools, prototypes en content.
 
-_15 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
+_16 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 | Datum | Titel | Type | Tags | Door |
 |---|---|---|---|---|
+| 2026-12-07 | [Beleidsvoorstel 'Leren mét AI' voor hbo aan OCW (v3.2)](2026-12-07-115214-ccac-beleidsvoorstel-leren-m-t-ai-voor-hbo-aan-ocw-v3-2.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, docentcompetenties, gamification, hbo, toetsing | Fabian |
 | 2026-12-07 | [Onderbouwing: AI in projectgebaseerd leren (PBL)](2026-12-07-110724-65be-onderbouwing-ai-in-projectgebaseerd-leren-pbl.md) | Bron / artikel | ai-in-hoger-onderwijs, bewijskwaliteit, cognitive-offloading, docentcompetenties, softskills | maik stegeman |
 | 2026-12-07 | [Bijlagen beleidsdocument en brandbrief: AI en herinrichting hbo](2026-12-07-105254-07a3-bijlagen-beleidsdocument-en-brandbrief-ai-en-herinrichting-h.md) | Voortgang | ai-in-hoger-onderwijs, bewijskwaliteit, cognitive-offloading, haalbaarheid, hbo, toetsing | Fabian |
 | 2026-12-07 | [Generatieve AI, onderzoekend vermogen en kwaliteit in het hbo](2026-12-07-104942-560f-generatieve-ai-onderzoekend-vermogen-en-kwaliteit-in-het-hbo.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, cognitive-offloading, hbo, softskills, toetsing | Noor |
