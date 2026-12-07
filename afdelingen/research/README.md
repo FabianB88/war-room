@@ -34,6 +34,7 @@ _25 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Brief aan MR HAN: AI dwingt tot vernieuwing van onderwijs](../creator-development/2026-12-07-121350-9424-brief-aan-mr-han-ai-dwingt-tot-vernieuwing-van-onderwijs.md)
 - 2026-12-07 - [Beleidsvoorstel en brandbrief 'Leren mét AI' aan OCW (hbo)](../creator-development/2026-12-07-121232-5e8e-beleidsvoorstel-en-brandbrief-leren-m-t-ai-aan-ocw-hbo.md)
 - 2026-12-07 - [Beleidsvoorstel 'Leren mét AI' voor hbo aan OCW (v3.2)](../creator-development/2026-12-07-115214-ccac-beleidsvoorstel-leren-m-t-ai-voor-hbo-aan-ocw-v3-2.md)
 - 2026-12-07 - [Brief aan MR HAN: AI-toetsing en voorstel mondeling gesprek](../centraal/2026-12-07-113410-bd53-brief-aan-mr-han-ai-toetsing-en-voorstel-mondeling-gesprek.md)

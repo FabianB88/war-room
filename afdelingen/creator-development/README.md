@@ -2,10 +2,11 @@
 
 Maakt tools, prototypes en content.
 
-_17 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
+_18 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 | Datum | Titel | Type | Tags | Door |
 |---|---|---|---|---|
+| 2026-12-07 | [Brief aan MR HAN: AI dwingt tot vernieuwing van onderwijs](2026-12-07-121350-9424-brief-aan-mr-han-ai-dwingt-tot-vernieuwing-van-onderwijs.md) | Overig | ai-in-hoger-onderwijs, bewijskwaliteit, docentcompetenties, hbo, toetsing | Fabian |
 | 2026-12-07 | [Beleidsvoorstel en brandbrief 'Leren mét AI' aan OCW (hbo)](2026-12-07-121232-5e8e-beleidsvoorstel-en-brandbrief-leren-m-t-ai-aan-ocw-hbo.md) | Onderzoek | ai-in-hoger-onderwijs, arbeidsmarkt, bewijskwaliteit, gamification, hbo, toetsing | Fabian |
 | 2026-12-07 | [Beleidsvoorstel 'Leren mét AI' voor hbo aan OCW (v3.2)](2026-12-07-115214-ccac-beleidsvoorstel-leren-m-t-ai-voor-hbo-aan-ocw-v3-2.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, docentcompetenties, gamification, hbo, toetsing | Fabian |
 | 2026-12-07 | [Onderbouwing: AI in projectgebaseerd leren (PBL)](2026-12-07-110724-65be-onderbouwing-ai-in-projectgebaseerd-leren-pbl.md) | Bron / artikel | ai-in-hoger-onderwijs, bewijskwaliteit, cognitive-offloading, docentcompetenties, softskills | maik stegeman |
