@@ -34,6 +34,7 @@ _25 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Brief aan MR HAN: AI-toetsing en voorstel mondeling gesprek](../centraal/2026-12-07-113410-bd53-brief-aan-mr-han-ai-toetsing-en-voorstel-mondeling-gesprek.md)
 - 2026-12-07 - [Onderbouwing: AI in projectgebaseerd leren (PBL)](../creator-development/2026-12-07-110724-65be-onderbouwing-ai-in-projectgebaseerd-leren-pbl.md)
 - 2026-12-07 - [Brief studenten aan MR HAN: toetsing herzien door AI](../centraal/2026-12-07-110349-9bef-brief-studenten-aan-mr-han-toetsing-herzien-door-ai.md)
 - 2026-12-07 - [Bijlagen beleidsdocument en brandbrief: AI en herinrichting hbo](../creator-development/2026-12-07-105254-07a3-bijlagen-beleidsdocument-en-brandbrief-ai-en-herinrichting-h.md)

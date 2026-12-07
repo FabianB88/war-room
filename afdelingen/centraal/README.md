@@ -2,10 +2,11 @@
 
 Bepaalt de richting, brengt alles samen en maakt de inhoud.
 
-_6 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
+_7 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 | Datum | Titel | Type | Tags | Door |
 |---|---|---|---|---|
+| 2026-12-07 | [Brief aan MR HAN: AI-toetsing en voorstel mondeling gesprek](2026-12-07-113410-bd53-brief-aan-mr-han-ai-toetsing-en-voorstel-mondeling-gesprek.md) | Overig | ai-in-hoger-onderwijs, bewijskwaliteit, hbo, softskills, toetsing | lucas |
 | 2026-12-07 | [Brief studenten aan MR HAN: toetsing herzien door AI](2026-12-07-110349-9bef-brief-studenten-aan-mr-han-toetsing-herzien-door-ai.md) | Idee | ai-in-hoger-onderwijs, bewijskwaliteit, cognitive-offloading, hbo, softskills, toetsing | lucas |
 | 2026-11-16 | [Bijlage brandbrief: onderbouwing van AI-signalen in hbo](2026-11-16-125743-b69b-bijlage-brandbrief-onderbouwing-van-ai-signalen-in-hbo.md) | Bron / artikel | ai-in-hoger-onderwijs, bewijskwaliteit, cognitive-offloading, docentcompetenties, hbo, toetsing | Joost |
 | 2026-11-16 | [Softskills en life skills per onderwijsrichting: literatuuroverzicht](2026-11-16-122848-131b-softskills-en-life-skills-per-onderwijsrichting-literatuurov.md) | Onderzoek | arbeidsmarkt, bewijskwaliteit, hbo, professionalisering, softskills | Jibbe |
