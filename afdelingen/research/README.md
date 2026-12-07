@@ -2,10 +2,11 @@
 
 Verzamelt en duidt onderzoek, bronnen en inzichten.
 
-_19 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
+_20 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 | Datum | Titel | Type | Tags | Door |
 |---|---|---|---|---|
+| 2026-12-07 | [Meta-analyse: effect van gamification op leren (Sailer & Homner)](2026-12-07-111013-805d-meta-analyse-effect-van-gamification-op-leren-sailer-homner.md) | Onderzoek | bewijskwaliteit, gamification, meta-analyse, motivatie, samenwerking | Colllin |
 | 2026-12-07 | [Games als leermiddel in het hbo: literatuuronderzoek](2026-12-07-110330-e110-games-als-leermiddel-in-het-hbo-literatuuronderzoek.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, docentcompetenties, hbo, privacy, softskills | Tein |
 | 2026-12-07 | [Projectgericht leren in het hbo: effectiviteit en rol van AI](2026-12-07-110129-4c58-projectgericht-leren-in-het-hbo-effectiviteit-en-rol-van-ai.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, hbo, studiebegeleiding, toetsing | Noor |
 | 2026-12-07 | [Research-pitch: AI en leren, wat weten we nu?](2026-12-07-105032-7425-research-pitch-ai-en-leren-wat-weten-we-nu.md) | Overig | ai-in-hoger-onderwijs, bewijskwaliteit, cognitive-offloading, docentcompetenties, hbo, toetsing | Luna |
