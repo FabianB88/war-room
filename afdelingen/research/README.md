@@ -26,6 +26,7 @@ _17 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Bijlagen beleidsdocument en brandbrief: AI en herinrichting hbo](../creator-development/2026-12-07-105254-07a3-bijlagen-beleidsdocument-en-brandbrief-ai-en-herinrichting-h.md)
 - 2026-12-07 - [Generatieve AI, onderzoekend vermogen en kwaliteit in het hbo](../creator-development/2026-12-07-104942-560f-generatieve-ai-onderzoekend-vermogen-en-kwaliteit-in-het-hbo.md)
 - 2026-12-07 - [Feedback op brandbrief: oplossingsrichting en didactiek ontbreken](../creator-development/2026-12-07-095633-92b0-feedback-op-brandbrief-oplossingsrichting-en-didactiek-ontbr.md)
 - 2026-12-07 - [Brandbrief aan OCW: AI-geletterdheid en herinrichting van het hbo](../creator-development/2026-12-07-095535-9f61-brandbrief-aan-ocw-ai-geletterdheid-en-herinrichting-van-het.md)

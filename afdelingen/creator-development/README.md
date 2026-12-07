@@ -2,10 +2,11 @@
 
 Maakt tools, prototypes en content.
 
-_13 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
+_14 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 | Datum | Titel | Type | Tags | Door |
 |---|---|---|---|---|
+| 2026-12-07 | [Bijlagen beleidsdocument en brandbrief: AI en herinrichting hbo](2026-12-07-105254-07a3-bijlagen-beleidsdocument-en-brandbrief-ai-en-herinrichting-h.md) | Voortgang | ai-in-hoger-onderwijs, bewijskwaliteit, cognitive-offloading, haalbaarheid, hbo, toetsing | Fabian |
 | 2026-12-07 | [Generatieve AI, onderzoekend vermogen en kwaliteit in het hbo](2026-12-07-104942-560f-generatieve-ai-onderzoekend-vermogen-en-kwaliteit-in-het-hbo.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, cognitive-offloading, hbo, softskills, toetsing | Noor |
 | 2026-12-07 | [Feedback op brandbrief: oplossingsrichting en didactiek ontbreken](2026-12-07-095633-92b0-feedback-op-brandbrief-oplossingsrichting-en-didactiek-ontbr.md) | Idee | ai-in-hoger-onderwijs, arbeidsmarkt, cognitive-offloading, toetsing, werkwijze | Fabian |
 | 2026-12-07 | [Brandbrief aan OCW: AI-geletterdheid en herinrichting van het hbo](2026-12-07-095535-9f61-brandbrief-aan-ocw-ai-geletterdheid-en-herinrichting-van-het.md) | Bron / artikel | ai-in-hoger-onderwijs, cognitive-offloading, docentcompetenties, hbo, softskills, toetsing | Fabian |
