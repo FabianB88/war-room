@@ -15,6 +15,7 @@ _6 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Onderbouwing: AI in projectgebaseerd leren (PBL)](../creator-development/2026-12-07-110724-65be-onderbouwing-ai-in-projectgebaseerd-leren-pbl.md)
 - 2026-12-07 - [Games als leermiddel in het hbo: literatuuronderzoek](../research/2026-12-07-110330-e110-games-als-leermiddel-in-het-hbo-literatuuronderzoek.md)
 - 2026-12-07 - [Projectgericht leren in het hbo: effectiviteit en rol van AI](../research/2026-12-07-110129-4c58-projectgericht-leren-in-het-hbo-effectiviteit-en-rol-van-ai.md)
 - 2026-12-07 - [Bijlagen beleidsdocument en brandbrief: AI en herinrichting hbo](../creator-development/2026-12-07-105254-07a3-bijlagen-beleidsdocument-en-brandbrief-ai-en-herinrichting-h.md)
