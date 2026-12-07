@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026-12-07-112548-294e",
+    "afdeling": "research",
+    "datum": "2026-12-07T11:25:48+00:00",
+    "verwerkt_op": "2026-12-07T11:26:24+00:00",
+    "ingestuurd_door": "Pieter",
+    "notitie": "",
+    "link": "",
+    "bestanden": [
+      {
+        "naam": "Expeditie-Deelpakket.zip",
+        "pad": "bestanden/research/2026-12-07-112548-294e/Expeditie-Deelpakket.zip",
+        "grootte": 23175
+      }
+    ],
+    "opmerkingen": [
+      "Expeditie-Deelpakket.zip: bestandstype kan AI niet lezen (wel downloadbaar)"
+    ],
+    "titel": "Inzending Pieter: onleesbaar zip-bestand, inhoud onbekend",
+    "samenvatting": "Pieter (Research) stuurde een inzending in met alleen het bestand 'Expeditie-Deelpakket.zip' en zonder begeleidende notitie. Het zip-bestand kon niet gelezen worden omdat dit bestandstype niet door de AI wordt ondersteund. Er is daarom geen inhoud beoordeeld en er is niets bekend over onderwerp, bronnen, methode of conclusies. Op basis van alleen de bestandsnaam kan niet worden vastgesteld wat het pakket bevat.",
+    "kernpunten": [
+      "Enige bijlage: Expeditie-Deelpakket.zip, niet leesbaar voor de AI (wel downloadbaar).",
+      "Geen notitie of toelichting van Pieter meegegeven.",
+      "Inhoud, onderwerp en relevantie voor de challenge zijn niet vast te stellen.",
+      "Er zijn geen cijfers, conclusies of methodes te melden."
+    ],
+    "type": "overig",
+    "tags": [
+      "documenten-delen",
+      "onderzoek",
+      "werkwijze"
+    ],
+    "relevantie": "Niet te beoordelen zonder inhoud. Het Centraal Team kan het zip-bestand handmatig downloaden en openen, of Pieter vragen een korte toelichting te geven en de bestanden los (bijvoorbeeld als PDF of Word) opnieuw in te sturen.",
+    "ook_relevant_voor": [
+      "centraal"
+    ],
+    "brontype": "overig",
+    "betrouwbaarheid": "",
+    "betrouwbaarheid_toelichting": "Er is geen inhoud gelezen, dus de betrouwbaarheid of onafhankelijkheid van de bron kan niet worden beoordeeld.",
+    "onzekerheden": "Alles over de inhoud is onbekend: onderwerp, bronsoort, kwaliteit en bruikbaarheid. De titel 'Expeditie-Deelpakket' suggereert een deel van een groter pakket, maar dat is een aanname en niet bevestigd. Een nieuwe inzending met leesbare bestanden of toelichting is nodig.",
+    "ai": true,
+    "md_pad": "afdelingen/research/2026-12-07-112548-294e-inzending-pieter-onleesbaar-zip-bestand-inhoud-onbekend.md",
+    "issue": 55
+  },
+  {
     "id": "2026-12-07-112105-7067",
     "afdeling": "research",
     "datum": "2026-12-07T11:21:05+00:00",

@@ -2,10 +2,11 @@
 
 Verzamelt en duidt onderzoek, bronnen en inzichten.
 
-_28 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
+_29 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 | Datum | Titel | Type | Tags | Door |
 |---|---|---|---|---|
+| 2026-12-07 | [Inzending Pieter: onleesbaar zip-bestand, inhoud onbekend](2026-12-07-112548-294e-inzending-pieter-onleesbaar-zip-bestand-inhoud-onbekend.md) | Overig | documenten-delen, onderzoek, werkwijze | Pieter |
 | 2026-12-07 | [Link naar webpagina 'Expeditie · Onderwijs van de Toekomst'](2026-12-07-112105-7067-link-naar-webpagina-expeditie-onderwijs-van-de-toekomst.md) | Overig | onderwijs-van-de-toekomst, onderzoek, werkwijze | Pieter |
 | 2026-12-07 | [Link naar website 'Expeditie · Onderwijs van de Toekomst'](2026-12-07-112105-8ddc-link-naar-website-expeditie-onderwijs-van-de-toekomst.md) | Overig | onderwijs-van-de-toekomst, onderzoek, werkwijze | Pieter |
 | 2026-12-07 | [Link naar webpagina 'Expeditie · Onderwijs van de Toekomst'](2026-12-07-112102-aabe-link-naar-webpagina-expeditie-onderwijs-van-de-toekomst.md) | Overig | ai-in-hoger-onderwijs, onderzoek, werkwijze | Pieter |
