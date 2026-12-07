@@ -2,10 +2,11 @@
 
 Verzamelt en duidt onderzoek, bronnen en inzichten.
 
-_17 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
+_18 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 | Datum | Titel | Type | Tags | Door |
 |---|---|---|---|---|
+| 2026-12-07 | [Projectgericht leren in het hbo: effectiviteit en rol van AI](2026-12-07-110129-4c58-projectgericht-leren-in-het-hbo-effectiviteit-en-rol-van-ai.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, hbo, studiebegeleiding, toetsing | Noor |
 | 2026-12-07 | [Research-pitch: AI en leren, wat weten we nu?](2026-12-07-105032-7425-research-pitch-ai-en-leren-wat-weten-we-nu.md) | Overig | ai-in-hoger-onderwijs, bewijskwaliteit, cognitive-offloading, docentcompetenties, hbo, toetsing | Luna |
 | 2026-12-07 | [Overzichtsrapport onderwijskunde: theorieën, didactiek en AI-implicaties](2026-12-07-102039-913c-overzichtsrapport-onderwijskunde-theorie-n-didactiek-en-ai-i.md) | Onderzoek | ai-in-hoger-onderwijs, bewijskwaliteit, privacy, studiebegeleiding, toetsing | Tein |
 | 2026-11-19 | [AI Onderzoeksacademie: zelfstudiecursus in 7 lessen](2026-11-19-123841-7a86-ai-onderzoeksacademie-zelfstudiecursus-in-7-lessen.md) | Bron / artikel | ai-in-hoger-onderwijs, onboarding, professionalisering, werkwijze | Jens Varwijk |

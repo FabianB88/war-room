@@ -14,6 +14,7 @@ _5 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Projectgericht leren in het hbo: effectiviteit en rol van AI](../research/2026-12-07-110129-4c58-projectgericht-leren-in-het-hbo-effectiviteit-en-rol-van-ai.md)
 - 2026-12-07 - [Bijlagen beleidsdocument en brandbrief: AI en herinrichting hbo](../creator-development/2026-12-07-105254-07a3-bijlagen-beleidsdocument-en-brandbrief-ai-en-herinrichting-h.md)
 - 2026-12-07 - [Research-pitch: AI en leren, wat weten we nu?](../research/2026-12-07-105032-7425-research-pitch-ai-en-leren-wat-weten-we-nu.md)
 - 2026-12-07 - [Generatieve AI, onderzoekend vermogen en kwaliteit in het hbo](../creator-development/2026-12-07-104942-560f-generatieve-ai-onderzoekend-vermogen-en-kwaliteit-in-het-hbo.md)
