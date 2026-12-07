@@ -1,5 +1,46 @@
 [
   {
+    "id": "2026-12-07-095633-92b0",
+    "afdeling": "creator-development",
+    "datum": "2026-12-07T09:56:33+00:00",
+    "verwerkt_op": "2026-12-07T09:57:02+00:00",
+    "ingestuurd_door": "Fabian",
+    "notitie": "feedback op de brandbrief. we missen nog heel veel. Vooral herinrichting onderwijs. we hebben wel het alarm, maar nog niet de oplossingsrichting!! moet research naar gedaan worden. didactische onderbouwing. Missen ook de kansen die AI biedt en het werkveld dat gaat veranderen + hoe doen we het dan zonder het leren te verliezen.. Hoe leren we sterker erdoor.",
+    "link": "",
+    "bestanden": [],
+    "opmerkingen": [],
+    "titel": "Feedback op brandbrief: oplossingsrichting en didactiek ontbreken",
+    "samenvatting": "Fabian (Creator & Development) geeft feedback op de brandbrief van het team. Volgens Fabian bevat de brief wel het alarm, maar mist het nog een oplossingsrichting, vooral rond herinrichting van het onderwijs. Ook ontbreken een didactische onderbouwing, de kansen die AI biedt en een beschrijving van hoe het werkveld verandert. Het ingestuurde bericht is een korte notitie zonder bijlage of brontekst, dus de feedback is niet verder uitgewerkt of onderbouwd.",
+    "kernpunten": [
+      "De brandbrief bevat het alarm, maar nog geen oplossingsrichting.",
+      "Herinrichting van het onderwijs wordt als belangrijkste ontbrekend onderdeel genoemd.",
+      "Er is een didactische onderbouwing nodig; hier moet Research onderzoek naar doen.",
+      "De kansen die AI biedt ontbreken in de brief.",
+      "Het veranderende werkveld (arbeidsmarkt) ontbreekt en moet worden toegevoegd.",
+      "Kernvraag: hoe benut je AI zonder het leren te verliezen, en hoe leren studenten er juist sterker door?"
+    ],
+    "type": "idee",
+    "tags": [
+      "ai-in-hoger-onderwijs",
+      "arbeidsmarkt",
+      "cognitive-offloading",
+      "toetsing",
+      "werkwijze"
+    ],
+    "relevantie": "Dit is een inhoudelijke gap-analyse van de brandbrief: de brief moet van probleemschets naar oplossingsrichting met didactische basis. Centraal kan hiermee de scope van de brief bijstellen en Research een concrete onderzoeksopdracht geven.",
+    "ook_relevant_voor": [
+      "research",
+      "centraal"
+    ],
+    "brontype": "eigen werk",
+    "betrouwbaarheid": "",
+    "betrouwbaarheid_toelichting": "Het is interne feedback van een teamlid op eigen teamwerk, geen extern bewijsmateriaal.",
+    "onzekerheden": "De notitie is kort en bevat geen concrete voorbeelden, bronnen of voorstellen voor de oplossingsrichting. Onduidelijk is welke versie van de brandbrief is beoordeeld, wat de gewenste prioriteit is en welke doelgroep (bijv. hbo) de herinrichting betreft.",
+    "ai": true,
+    "md_pad": "afdelingen/creator-development/2026-12-07-095633-92b0-feedback-op-brandbrief-oplossingsrichting-en-didactiek-ontbr.md",
+    "issue": 37
+  },
+  {
     "id": "2026-12-07-095535-9f61",
     "afdeling": "creator-development",
     "datum": "2026-12-07T09:55:35+00:00",

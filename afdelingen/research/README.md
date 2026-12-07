@@ -24,6 +24,7 @@ _15 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Feedback op brandbrief: oplossingsrichting en didactiek ontbreken](../creator-development/2026-12-07-095633-92b0-feedback-op-brandbrief-oplossingsrichting-en-didactiek-ontbr.md)
 - 2026-12-07 - [Brandbrief aan OCW: AI-geletterdheid en herinrichting van het hbo](../creator-development/2026-12-07-095535-9f61-brandbrief-aan-ocw-ai-geletterdheid-en-herinrichting-van-het.md)
 - 2026-11-16 - [Bijlage brandbrief: onderbouwing van AI-signalen in hbo](../centraal/2026-11-16-125743-b69b-bijlage-brandbrief-onderbouwing-van-ai-signalen-in-hbo.md)
 - 2026-11-16 - [Docentacademie: e-learning AI-basiscompetenties voor docenten](../creator-development/2026-11-16-124446-61e8-docentacademie-e-learning-ai-basiscompetenties-voor-docenten.md)

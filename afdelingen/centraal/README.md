@@ -14,6 +14,7 @@ _5 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Feedback op brandbrief: oplossingsrichting en didactiek ontbreken](../creator-development/2026-12-07-095633-92b0-feedback-op-brandbrief-oplossingsrichting-en-didactiek-ontbr.md)
 - 2026-12-07 - [Brandbrief aan OCW: AI-geletterdheid en herinrichting van het hbo](../creator-development/2026-12-07-095535-9f61-brandbrief-aan-ocw-ai-geletterdheid-en-herinrichting-van-het.md)
 - 2026-11-19 - [Klein Nederlands taalmodel voor hoger onderwijs: kernsamenvatting rapport](../research/2026-11-19-121559-9b81-klein-nederlands-taalmodel-voor-hoger-onderwijs-kernsamenvat.md)
 - 2026-11-16 - [Soevereine AI voor beoordeling van softskills-voortgangsgesprekken in hbo](../research/2026-11-16-130021-2c6c-soevereine-ai-voor-beoordeling-van-softskills-voortgangsgesp.md)
