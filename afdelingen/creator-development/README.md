@@ -24,6 +24,7 @@ _15 inzending(en). Dit overzicht wordt automatisch bijgewerkt._
 
 ## Ook relevant voor deze afdeling
 
+- 2026-12-07 - [Life- en softskills en toetsing van hbo-studenten in het AI-tijdperk](../research/2026-12-07-111600-7d24-life-en-softskills-en-toetsing-van-hbo-studenten-in-het-ai-t.md)
 - 2026-12-07 - [Meta-analyse: gamification verhoogt intrinsieke motivatie slechts beperkt](../research/2026-12-07-111216-4e56-meta-analyse-gamification-verhoogt-intrinsieke-motivatie-sle.md)
 - 2026-12-07 - [Meta-analyse: effect van gamification op leren (Sailer & Homner)](../research/2026-12-07-111013-805d-meta-analyse-effect-van-gamification-op-leren-sailer-homner.md)
 - 2026-12-07 - [Brief studenten aan MR HAN: toetsing herzien door AI](../centraal/2026-12-07-110349-9bef-brief-studenten-aan-mr-han-toetsing-herzien-door-ai.md)

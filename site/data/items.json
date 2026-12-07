@@ -1,5 +1,54 @@
 [
   {
+    "id": "2026-12-07-111600-7d24",
+    "afdeling": "research",
+    "datum": "2026-12-07T11:16:00+00:00",
+    "verwerkt_op": "2026-12-07T11:16:33+00:00",
+    "ingestuurd_door": "Bart Gerritz",
+    "notitie": "",
+    "link": "",
+    "bestanden": [
+      {
+        "naam": "wat veranderd er door de komst van ai en welke life en soft skills zijn en blijven belangrijk.docx",
+        "pad": "bestanden/research/2026-12-07-111600-7d24/wat veranderd er door de komst van ai en welke life en soft skills zijn en blijven belangrijk.docx",
+        "grootte": 18896
+      }
+    ],
+    "opmerkingen": [],
+    "titel": "Life- en softskills en toetsing van hbo-studenten in het AI-tijdperk",
+    "samenvatting": "Dit document is een onderzoeksnotitie over welke life- en softskills hbo-studenten nodig hebben nu AI steeds meer kenniswerk ondersteunt of uitvoert, en hoe een opleiding die vaardigheden kan toetsen. Het steunt op OECD (Digital Education Outlook 2026), UNESCO (AI competency framework for students), LifeComp (Europese Commissie) en Cedefop. De kern: softskills worden belangrijker omdat studenten AI-output moeten kunnen controleren en verantwoordelijkheid moeten houden. Het stelt een toetsopzet voor met drie beoordelingsdelen (resultaat, proces, individuele beheersing) en een tabel met zes vaardigheden en mogelijk toetsbewijs.",
+    "kernpunten": [
+      "OECD waarschuwt dat een goed AI-ondersteund eindproduct niet bewijst dat de student de kennis of vaardigheid zelf beheerst; te veel leunen op AI kan kritisch denken, metacognitie en beoordelingsvermogen verzwakken.",
+      "OECD adviseert dat studenten basiskennis en vaardigheden ook zonder generatieve AI leren en aantonen.",
+      "UNESCO-kader benadrukt een mensgerichte houding, AI-ethiek, AI-kennis en kritisch beoordelen; studenten zijn ook verantwoordelijke deelnemers aan de samenleving.",
+      "Zes relevante vaardigheden: kritisch denken/AI-geletterdheid, systeemdenken, communicatie, samenwerken, zelfregulering en leren leren, en omgaan met onzekerheid/ethisch oordeelsvermogen.",
+      "Voorgestelde toetsing: realistisch beroepsvraagstuk (bijv. advies over een circulaire oplossing) met AI toegestaan waar passend, beoordeeld op resultaat, proces en individuele beheersing.",
+      "Aanvullend: korte mondelinge verdediging, kleine individuele opdracht zonder AI en vooraf opgestelde rubrics met observeerbare criteria (bijv. minstens één AI-claim controleren aan betrouwbare bronnen).",
+      "Groepsproducten bewijzen niet automatisch individuele beheersing; combineer met individuele toelichting. Zelfreflectie en peerfeedback zijn aanvullend en moeten door concreet werk worden gestaafd."
+    ],
+    "type": "onderzoek",
+    "tags": [
+      "ai-in-hoger-onderwijs",
+      "bewijskwaliteit",
+      "cognitive-offloading",
+      "hbo",
+      "softskills",
+      "toetsing"
+    ],
+    "relevantie": "Biedt een onderbouwd kader voor de challenge over AI in het onderwijs: welke vaardigheden ertoe doen en hoe toetsing kan meebewegen. Het Centraal Team kan de toetsopzet en vaardighedentabel gebruiken als basis voor een advies of concept.",
+    "ook_relevant_voor": [
+      "centraal",
+      "creator-development"
+    ],
+    "brontype": "overig",
+    "betrouwbaarheid": "middel",
+    "betrouwbaarheid_toelichting": "Het document leunt op gezaghebbende institutionele bronnen (OECD, UNESCO, Europese Commissie, Cedefop), maar de auteur en de eigen onderbouwing van de toetsopzet zijn niet vermeld en het is geen peer-reviewed onderzoek.",
+    "onzekerheden": "Het is onduidelijk wie de notitie schreef en hoe de bronnen zijn geselecteerd; de bronnen worden alleen genoemd, zonder links of citaten, en de OECD-claims zijn niet zelf gecontroleerd. De toetsopzet en rubrics zijn een voorstel zonder empirische toetsing of pilot, en er staan geen cijfers in. Praktische haalbaarheid (werkdruk docenten, schaalbaarheid van mondelinge verdedigingen) wordt niet besproken. Er is geen notitie van de inzender meegegeven.",
+    "ai": true,
+    "md_pad": "afdelingen/research/2026-12-07-111600-7d24-life-en-softskills-en-toetsing-van-hbo-studenten-in-het-ai-t.md",
+    "issue": 50
+  },
+  {
     "id": "2026-12-07-111248-eb0d",
     "afdeling": "research",
     "datum": "2026-12-07T11:12:48+00:00",
